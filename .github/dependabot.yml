@@ -7,6 +7,8 @@ updates:
     allow:
     - dependency-name: "*"
       dependency-type: "direct"
+    cooldown:
+      default-days: 14
     groups:
       all-dependencies:
         patterns:
@@ -19,6 +21,8 @@ updates:
     allow:
     - dependency-name: "*"
       dependency-type: "direct"
+    cooldown:
+      default-days: 14
     groups:
       all-dependencies:
         patterns:
@@ -31,6 +35,8 @@ updates:
     allow:
     - dependency-name: "*"
       dependency-type: "direct"
+    cooldown:
+      default-days: 14
     groups:
       all-dependencies:
         patterns:
